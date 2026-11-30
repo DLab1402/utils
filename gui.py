@@ -7,7 +7,7 @@ from matplotlib.widgets import CheckButtons, Button
 # ==============================================================================
 # 1. CONFIGURATION: Update your folder path and 14 disease labels here
 # ==============================================================================
-DATA_FOLDER = Path("/mnt/my_volume/my_data/arrhythmias/paperdata")  # <-- CHANGE THIS to your folder path
+DATA_FOLDER = Path("/mnt/my_volume/my_data/paperdata")  # <-- CHANGE THIS to your folder path
 ITEMS_PER_PAGE = 15                       # Number of files shown per page
 
 LABEL_NAMES = {
